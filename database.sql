@@ -55,17 +55,15 @@ CREATE TABLE book_requests (
     FOREIGN KEY (user_id) REFERENCES users(id)
 );
 
--- Insert default admin user (password: admin123)
-INSERT INTO users (username, password, full_name, email, role) VALUES
-('admin', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'Admin User', 'admin@library.com', 'admin');
-
--- Insert default librarian (password: lib123)
-INSERT INTO users (username, password, full_name, email, role) VALUES
-('librarian', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'Dhruvin Librarian', 'dhruvin@library.com', 'librarian');
-
--- Insert default student (password: student123)
-INSERT INTO users (username, password, full_name, email, role, student_id) VALUES
-('ayaan', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'Ayaan Student', 'ayaan@student.com', 'student', 'STU001');
+-- Create your first admin account locally (no default accounts are shipped):
+-- 1. Generate a bcrypt hash on your own machine, for example:
+--    php -r "echo password_hash('<strong-password-you-choose>', PASSWORD_DEFAULT);"
+-- 2. Replace '<your-generated-bcrypt-hash>' below, uncomment the INSERT, and run it.
+-- INSERT INTO users (username, password, full_name, email, role) VALUES
+-- ('admin', '<your-generated-bcrypt-hash>', 'Admin User', 'admin@library.com', 'admin');
+-- To add librarian/student accounts afterwards, copy that line, change the
+-- username, full_name, email and role ('librarian' or 'student'; students
+-- also get a student_id). Further users can be added from the admin panel.
 
 -- Insert sample books
 INSERT INTO books (title, author, isbn, category, quantity, available_quantity, description) VALUES

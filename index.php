@@ -77,24 +77,6 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
                     Login
                 </button>
             </form>
-
-            <div style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #e2e8f0;">
-                <p style="font-size: 12px; color: #718096; text-align: center; margin-bottom: 10px;">Demo Credentials:</p>
-                <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; font-size: 11px; color: #718096;">
-                    <div style="text-align: center; padding: 8px; background: #f7fafc; border-radius: 8px;">
-                        <strong style="color: #667eea;">Student</strong><br>
-                        ayaan / password
-                    </div>
-                    <div style="text-align: center; padding: 8px; background: #f7fafc; border-radius: 8px;">
-                        <strong style="color: #667eea;">Librarian</strong><br>
-                        librarian / password
-                    </div>
-                    <div style="text-align: center; padding: 8px; background: #f7fafc; border-radius: 8px;">
-                        <strong style="color: #667eea;">Admin</strong><br>
-                        admin / password
-                    </div>
-                </div>
-            </div>
         </div>
     </div>
 </body>

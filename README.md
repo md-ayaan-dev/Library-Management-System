@@ -146,13 +146,9 @@ Library Management System/
 
 ---
 
-## 🔐 Demo Credentials
+## 🔐 Accounts — Create Your Own
 
-| Role | Username | Password | Name |
-|------|----------|----------|------|
-| **Student** | `ayaan` | `password` | Ayaan Student |
-| **Librarian** | `librarian` | `password` | Dhruvin Librarian |
-| **Admin** | `admin` | `password` | Admin User |
+No demo accounts or passwords are published in this repository. After importing `database.sql`, create your first user locally (see the commented template at the end of `database.sql` for generating a bcrypt hash), then add other users from the admin panel.
 
 ---
 
